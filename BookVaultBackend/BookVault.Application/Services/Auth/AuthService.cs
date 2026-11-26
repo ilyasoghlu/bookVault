@@ -75,7 +75,7 @@ public class AuthService : IAuthService
 		return user.Id;
 	}
 
-	public async Task<string> LoginAsync(LoginRequest request)
+	public async Task<string> LoginAsync(string userEmail, LoginRequest request)
 	{
 		var email = request.Email.Trim().ToLowerInvariant();
 
@@ -113,5 +113,15 @@ public class AuthService : IAuthService
 		return await _userRuleRepository
 			.GetUserPermissionsAsync(userId);
 	}
+
+    public async Task LoginAsync(string userEmail, string password)
+    {
+        throw new NotImplementedException();
+    }
+
+    public async Task LoginAsync(LoginRequest request)
+    {
+        throw new NotImplementedException();
+    }
 }
 

@@ -18,7 +18,7 @@
           }
         }
       },
-      "coverlet.collector/10.1.0": {
+      "coverlet.collector/10.1.1": {
         "type": "package",
         "build": {
           "build/net8.0/coverlet.collector.targets": {}
@@ -812,10 +812,10 @@
         "readme.txt"
       ]
     },
-    "coverlet.collector/10.1.0": {
-      "sha512": "SlYCIHnBYxINSUpR75SiM5JEmnx11pqT+Ac/C/fUqTTA0dLPl9eYzmFXKKuxmQhL3ZdTQl4PBD3YdAxAauaKLQ==",
+    "coverlet.collector/10.1.1": {
+      "sha512": "iRWGpNzKG6/pA0VzAt+WDzFAPMHvs/E4ZxeSYiEaAa7MzFhAcWcIWd7RDNLhCBenpSNdJCwm42UcQP4nGUbwJQ==",
       "type": "package",
-      "path": "coverlet.collector/10.1.0",
+      "path": "coverlet.collector/10.1.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1034,7 +1034,7 @@
         "build/netstandard2.0/zh-Hant/Microsoft.TestPlatform.CoreUtilities.resources.dll",
         "build/netstandard2.0/zh-Hant/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll",
         "coverlet-icon.png",
-        "coverlet.collector.10.1.0.nupkg.sha512",
+        "coverlet.collector.10.1.1.nupkg.sha512",
         "coverlet.collector.nuspec"
       ]
     },
@@ -2084,7 +2084,7 @@
       "BookVault.Application >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 18.11.0",
       "Moq >= 4.21.0",
-      "coverlet.collector >= 10.1.0",
+      "coverlet.collector >= 10.1.1",
       "xunit >= 2.9.3",
       "xunit.runner.visualstudio >= 4.0.1"
     ]
@@ -2157,7 +2157,7 @@
             "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
             "suppressParent": "All",
             "target": "Package",
-            "version": "[10.1.0, )"
+            "version": "[10.1.1, )"
           },
           "xunit": {
             "target": "Package",

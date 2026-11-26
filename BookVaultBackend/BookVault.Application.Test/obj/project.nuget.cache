@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "qGxPKorVuyU=",
+  "dgSpecHash": "x2xF8Cf2Jsk=",
   "success": true,
   "projectFilePath": "C:\\Users\\elshan.musa\\Documents\\Projects\\BookVaultProject\\BookVaultBackend\\BookVault.Application.Test\\BookVault.Application.Test.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\elshan.musa\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
-    "C:\\Users\\elshan.musa\\.nuget\\packages\\coverlet.collector\\10.1.0\\coverlet.collector.10.1.0.nupkg.sha512",
+    "C:\\Users\\elshan.musa\\.nuget\\packages\\coverlet.collector\\10.1.1\\coverlet.collector.10.1.1.nupkg.sha512",
     "C:\\Users\\elshan.musa\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\elshan.musa\\.nuget\\packages\\microsoft.aspnetcore.authorization\\8.0.19\\microsoft.aspnetcore.authorization.8.0.19.nupkg.sha512",
     "C:\\Users\\elshan.musa\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\8.0.19\\microsoft.aspnetcore.cryptography.internal.8.0.19.nupkg.sha512",

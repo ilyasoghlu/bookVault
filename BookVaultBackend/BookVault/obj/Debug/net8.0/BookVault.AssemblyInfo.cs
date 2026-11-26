@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BookVault")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b7329c3ec105de078f74fbba5461b1882089f05")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff908339d9a390972827aa645dab1df163308d28")]
 [assembly: System.Reflection.AssemblyProductAttribute("BookVault")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BookVault")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
